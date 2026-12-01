@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Job Application Form</h1>
+            <p>Apply for your dream job today!</p>
+        </div>
+
+        <form action="#" method="post" enctype="multipart/form-data">
+
+            <h2>Personal Information</h2>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Full Name *</label>
+                    <input type="text" name="fullname"
+                    placeholder="Enter your full name"
+                    required minlength="3">
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address *</label>
+                    <input type="email" name="email"
+                    placeholder="example@gmail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Phone Number *</label>
+                    <input type="tel" name="phone"
+                    placeholder="10-digit mobile number"
+                    pattern="[0-9]{10}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Date of Birth</label>
+                    <input type="date" name="dob">
+                </div>
+
+                <div class="form-group">
+                    <label>Gender</label>
+                    <select name="gender">
+                        <option value="">Select Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                        <option>Prefer not to say</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Address *</label>
+                    <input type="text" name="address"
+                    placeholder="Enter your address" required>
+                </div>
+            </div>
+
+            <h2>Job Details</h2>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Position Applied For *</label>
+                    <select name="position" required>
+                        <option value="">Select Position</option>
+                        <option>Software Developer</option>
+                        <option>Web Designer</option>
+                        <option>Data Analyst</option>
+                        <option>UI/UX Designer</option>
+                        <option>Marketing Executive</option>
+                        <option>HR Executive</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Employment Type *</label>
+                    <select name="employment" required>
+                        <option value="">Select Type</option>
+                        <option>Full Time</option>
+                        <option>Part Time</option>
+                        <option>Internship</option>
+                        <option>Work From Home</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Expected Salary (Per Month)</label>
+                    <input type="number" name="salary"
+                    placeholder="Enter expected salary" min="0">
+                </div>
+
+                <div class="form-group">
+                    <label>Experience (Years)</label>
+                    <input type="number" name="experience"
+                    min="0" max="50" placeholder="Enter experience">
+                </div>
+            </div>
+
+            <h2>Educational Qualification</h2>
+
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Highest Qualification *</label>
+                    <select name="qualification" required>
+                        <option value="">Select Qualification</option>
+                        <option>Higher Secondary</option>
+                        <option>Diploma</option>
+                        <option>Bachelor's Degree</option>
+                        <option>Master's Degree</option>
+                        <option>PhD</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>College / University</label>
+                    <input type="text" name="college"
+                    placeholder="Enter college name">
+                </div>
+
+                <div class="form-group">
+                    <label>Passing Year</label>
+                    <input type="number" name="year"
+                    min="1950" max="2035" placeholder="YYYY">
+                </div>
+
+                <div class="form-group">
+                    <label>Skills *</label>
+                    <input type="text" name="skills"
+                    placeholder="HTML, CSS, Java, Python" required>
+                </div>
+            </div>
+
+            <h2>Additional Information</h2>
+
+            <div class="form-group">
+                <label>Upload Resume (PDF/DOC) *</label>
+                <input type="file" name="resume"
+                accept=".pdf,.doc,.docx" required>
+            </div>
+
+            <div class="form-group">
+                <label>Why should we hire you?</label>
+                <textarea name="message" rows="4"
+                placeholder="Write a short introduction about yourself..."
+                maxlength="500"></textarea>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="agree" required>
+                <label for="agree">
+                    I confirm that the information provided is correct.
+                </label>
+            </div>
+
+            <div class="buttons">
+                <button type="submit" class="submit-btn">
+                    Submit Application
+                </button>
+
+                <button type="reset" class="reset-btn">
+                    Reset Form
+                </button>
+            </div>
+
+            <p class="footer">
+                Thank you for your interest in joining our team!
+            </p>
+
+        </form>
+    </div>
+
+</body>
+</html>
